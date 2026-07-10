@@ -1,11 +1,11 @@
 import { serve } from "inngest/next";
-import { inngest, syncUserCreation, syncUserDeletion, syncUserUpdate } from "@/config/Inngest";
+import { inngest, syncUserCreation, syncUserDeletion, syncUserUpdation } from "@/config/Inngest";
 
 export const { GET, POST, PUT } = serve({
   client: inngest,
   functions: [
     syncUserCreation,
-    syncUserUpdate,
+    syncUserUpdation,
     syncUserDeletion
   ],
 });

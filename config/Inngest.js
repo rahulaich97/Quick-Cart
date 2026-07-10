@@ -22,7 +22,7 @@ export const syncUserCreation = inngest.createFunction(
 );
 
 //Inngest Funtion to update user data in a database
-export const syncUserUpdate = inngest.createFunction(
+export const syncUserUpdation = inngest.createFunction(
   { id: "update-user-from-clerk" },
   { event: "clerk/user.updated" },
   async ({ event }) => {
